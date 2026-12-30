@@ -1,0 +1,10 @@
+{
+  "description": "nextcloud Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "nextcloud",
+    "repo": "https://nextcloud.github.io/helm",
+    "versionLimit": 4
+  }
+}
